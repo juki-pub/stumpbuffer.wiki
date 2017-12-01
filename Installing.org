@@ -1,0 +1,1 @@
+Ensure that you have stumpish available. Load ~emacs/stumpbuffer/~ in Emacs and ~cl/stumpbuffer/~ in Stumpwm.
