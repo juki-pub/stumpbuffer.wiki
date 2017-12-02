@@ -59,7 +59,7 @@ By default everything will be sorted by number. Set ~stumpbuffer-data-ordered-p~
 * Window line format
  
  The variable ~stumpbuffer-window-format~ determines which fields to
- show for windows. It should be a list of three element lists in form
+ show for windows. It should be a list of 1-4 element lists in form
 
  #+BEGIN_EXAMPLE
  ((field-key &optional width title format-fn)
